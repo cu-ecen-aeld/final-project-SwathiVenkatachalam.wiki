@@ -83,6 +83,7 @@ Note: Insert SD card, select image and run.
 * If you have the HDMI monitor connected you should see the RaspberryPi booted up. Login to Buildroot using username and password. 
 * Run ifup wlan0 to turn on Wifi. It will automatically get connected to the SSID mentioned in the config file. 
 * Check if frame capture is successful by running `./capture` to store the captured 30 frames. 
+* Congratulations! Now you have the basic set up for running the Stereo Vision Application. 
 
 
 # Future Ideas
