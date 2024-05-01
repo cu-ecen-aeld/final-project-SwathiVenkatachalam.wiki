@@ -44,7 +44,9 @@ Using the above parameters, a stereo vision depth map could be performed by foll
 3. Run the client application in Raspberry pi
 - In the `/root` directory on your raspi, change the ip address of the server to bind same as the host on line 30 `serverAddress`
 - run the python script 
+
 `python3 capture.py`
+
 - This will perform the stereo vision calculations on the cameras and send 3 images to the server which are the rectified right, rectified left and depth image
 
 Pre-requisites:
