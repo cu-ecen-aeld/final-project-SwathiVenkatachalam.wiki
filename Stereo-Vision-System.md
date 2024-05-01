@@ -21,6 +21,9 @@ This wiki page will help you build on from our Stereo VisionPi project. We will 
 Note: Update the Application Code link and commit version in the .mk file.
 * Make changes to `base_external` files: `Config.in`, `external.desc` and external.mk` to match the changes made above. Refer this [commit](https://github.com/cu-ecen-aeld/final-project-SwathiVenkatachalam/commit/6c8266c102e936f326df1e07e510011a49ab09a3)
 * Build `./build.sh`
+* After flashing on RPi, login with credentials.
+* You can see the camera package loaded on Buildroot. 
+* Just run code on buildroot now to capture and store frames.
 
 
 ## Configuring camera calibration parameters for the stereo system and image rectification
