@@ -5,6 +5,11 @@ This wiki page will help you build on from our Stereo VisionPi project. We will 
 # Implementation Steps
 ## Camera Interfacing and Running it on Buildroot
 
+Research and understand the V4L2 driver for the Caera device.
+Check if your Camera driver is working fine on Raspbian OS first before moving into Buildroot build system.
+Once you have the application code running on Raspbian OS, it should be fairly simple to make it work on Buildroot.
+
+
 ## Configuring camera calibration parameters for the stereo system and image rectification
 
 
