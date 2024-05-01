@@ -20,14 +20,14 @@ Pre-requisites:
 Perform the steps given below to build the application code:
 
 * Clone this repository by using the command given below:
-git clone https://github.com/cu-ecen-aeld/final-project-SwathiVenkatachalam.git
+`git clone https://github.com/cu-ecen-aeld/final-project-SwathiVenkatachalam.git`
 
 * Clean, Build and Run the code by running the following commands:
-cd final-project-Suraj-Ajjampur
-cd buildroot
-make distclean
-cd ..
-./build.sh
+`cd final-project-SwathiVenkatachalam`
+`cd buildroot`
+`make distclean`
+`cd ..`
+`./build.sh`
 Note: Check if the image has been created in the buildroot/output/images/sdcard.img
 
 * Flash the image onto the RPi using Rufus Software
