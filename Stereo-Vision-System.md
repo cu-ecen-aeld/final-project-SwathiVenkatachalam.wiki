@@ -13,6 +13,8 @@ This wiki page will help you build on from our Stereo VisionPi project. We will 
 * Clone the basic Buildroot repo from [here](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
 * Do the Buildroot Hardware Support steps for RPi as given [here](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
 * Enter buildroot folder by `cd buildroot'
+* Do 'make menuconfig'
+* Run 'save-config.sh' 
 
 
 ## Configuring camera calibration parameters for the stereo system and image rectification
