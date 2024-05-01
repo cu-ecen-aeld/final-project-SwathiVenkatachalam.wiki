@@ -20,9 +20,11 @@ Pre-requisites:
 Perform the steps given below to build the application code:
 
 * Clone this repository by using the command given below:
+
 `git clone https://github.com/cu-ecen-aeld/final-project-SwathiVenkatachalam.git`
 
 * Clean, Build and Run the code by running the following commands:
+
 `cd final-project-SwathiVenkatachalam`
 
 `cd buildroot`
