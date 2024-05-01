@@ -82,7 +82,7 @@ Note: Insert SD card, select image and run.
 * Reboot RPi after inserting SD card.
 * If you have the HDMI monitor connected you should see the RaspberryPi booted up. Login to Buildroot using username and password. 
 * Run ifup wlan0 to turn on Wifi. It will automatically get connected to the SSID mentioned in the config file. 
-* Run ./capture to store the captured 30 frames. 
+* Check if frame capture is successful by running `./capture` to store the captured 30 frames. 
 
 
 # Future Ideas
