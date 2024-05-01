@@ -40,4 +40,6 @@ Note: Insert SD card, select image and run.
 
 
 # Future Ideas
+* Use Gstreamer to stream video.
+* Calculate actual distance of object from camera.
 
