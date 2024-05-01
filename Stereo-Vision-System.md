@@ -14,11 +14,10 @@ This wiki page will help you build on from our Stereo VisionPi project. We will 
 For camera calibration, we use the calibrate.py script to calculate the camera matrix and the distortion parameters.
 A few sample images are provided for the checkerboard pattern in the (image_set_0)[https://github.com/cu-ecen-aeld/final-project-KapureCUB/tree/master/image_set_0] folder. 
 Follow the instruction below to calculate the camera matrix
-`
-git clone https://github.com/cu-ecen-aeld/final-project-KapureCUB/tree/master
-cd final-project-KapureCUB/image_set_0
-python3 calibrate.py
-`
+`git clone https://github.com/cu-ecen-aeld/final-project-KapureCUB/tree/master`
+`cd final-project-KapureCUB/image_set_0`
+`python3 calibrate.py`
+
 
 You can change the images present in this folder to be replace with your own image set and perform the calibration. The script return the camera parameters and distortion parameters in the output. 
 You can also change the frame parameters on line 7 of the calibrate.py script
