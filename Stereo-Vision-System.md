@@ -10,7 +10,7 @@ This wiki page will help you build on from our Stereo VisionPi project. We will 
 * Check if your Camera driver is working fine on Raspbian OS first before moving into Buildroot build system.
 * Once you have the application code running on Raspbian OS, it should be fairly simple to make it work on Buildroot.
 * Push your application code onto a Github Repository.
-* Clone the basic Buildroot repo at 
+* Clone the basic Buildroot repo [here](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
 * Enter buildroot folder by `cd buildroot'
 
 
