@@ -11,9 +11,34 @@ This wiki page will help you build on from our Stereo VisionPi project. We will 
 
 
 ## Configuring camera calibration parameters for the stereo system and image rectification
+For camera calibration, we use the calibrate.py script to calculate the camera matrix and the distortion parameters.
+A few sample images are provided for the checkerboard pattern in the (image_set_0)[https://github.com/cu-ecen-aeld/final-project-KapureCUB/tree/master/image_set_0] folder. 
+Follow the instruction below to calculate the camera matrix
+`
+git clone https://github.com/cu-ecen-aeld/final-project-KapureCUB/tree/master
+cd final-project-KapureCUB/image_set_0
+python3 calibrate.py
+`
 
+You can change the images present in this folder to be replace with your own image set and perform the calibration. The script return the camera parameters and distortion parameters in the output. 
+You can also change the frame parameters on line 7 of the calibrate.py script
 
 ## Building Application Code
+Using the above parameters, a stereo vision depth map could be performed by following the steps below
+1. Change the below values in accordance to the values you got from the camera calibration
+![image](https://github.com/cu-ecen-aeld/final-project-SwathiVenkatachalam/assets/143363823/93d2f948-9b99-45af-a076-c2cd161dbcff)
+
+2. Run the server code by modifying the server ip in the socket_server.py 
+- go to your terminal on your host pc and type `ipconfig` on windows or `ifconfig` on linux
+- check the ipv4 address of you host and update this ip in you socket_server.py script on line 16
+- run this code on your host 
+`python3 socket_server.py`
+
+3. Run the client application in Raspberry pi
+- In the `/root` directory on your raspi, change the ip address of the server to bind same as the host on line 30 `serverAddress`
+- run the python script 
+`python3 capture.py`
+- This will perform the stereo vision calculations on the cameras and send 3 images to the server which are the rectified right, rectified left and depth image
 
 Pre-requisites:
 
